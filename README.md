@@ -8,6 +8,20 @@
 
 Hands-on, independent security engineering training. Principles first. Tools second. Demonstrate competency rather than merely complete a walkthrough.
 
+## CyberForge lab architecture
+
+One shared cyber range, three security disciplines. CyberRed uses a segmented Proxmox VE environment for authorized offensive assessments, while CyberBlue provides defensive visibility and CyberPurple is planned for integrated control validation.
+
+![CyberForge logical range architecture](assets/cyberforge-lab-overview.svg)
+
+| Security zone | Existing baseline | Proposed expansion |
+|---|---|---|
+| Offensive | Kali Linux | Parrot Security OS |
+| Target systems | Windows 11 test endpoint | Windows Server AD DS/DNS and separate domain-joined Windows 11 workstation |
+| Defensive | Ubuntu SOC, Linux Mint | Additional telemetry as training requires |
+
+**Resource orchestration:** The planned Red, Blue and Purple operating profiles start only the workloads required for an exercise. Cross-zone access must be explicitly scoped and validated; no unrestricted routing is implied. This public architecture omits internal addresses and management details. Existing inventory reflects the documented baseline, not a live host audit.
+
 ## Training methodology
 
 ![Assessment lifecycle](cyberred-module-01/assets/assessment-lifecycle.svg)
